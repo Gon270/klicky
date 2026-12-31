@@ -35,6 +35,8 @@ Thank you to everyone helping Klicky grow, from its original macOS foundation to
 | [dmoulishaa-27](https://github.com/dmoulishaa-27) | Illustrated macOS menu bar walkthrough and verification on Apple Silicon | [Merged PRs](https://github.com/Muneer320/klicky/pulls?q=is%3Apr+is%3Amerged+author%3Admoulishaa-27) · [Commits](https://github.com/Muneer320/klicky/commits/master/?author=dmoulishaa-27) |
 | [Meenu55](https://github.com/Meenu55) | Contributor tracker assignment durations and tests | [Merged PRs](https://github.com/Muneer320/klicky/pulls?q=is%3Apr+is%3Amerged+author%3AMeenu55) · [Commits](https://github.com/Muneer320/klicky/commits/master/?author=Meenu55) |
 
+| [Gon270](https://github.com/Gon270) | Regression tests and malformed ffprobe metadata handling for sound-pack creation ([#547](https://github.com/Muneer320/klicky/issues/547)) | [Commits](https://github.com/Muneer320/klicky/commits/master/?author=Gon270) |
+
 ## Join the contributors
 
 New contributors are welcome! Append your entry at the end of the table, or update your own existing entry. Keep one row per contributor. See the [contribution guide](CONTRIBUTING.md#contributor-credit) for details.
