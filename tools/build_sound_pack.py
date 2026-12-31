@@ -82,7 +82,8 @@ def audio_length_ms(audio, ffprobe):
     stream = streams[0]
     if not isinstance(stream, dict) or stream.get("codec_name") != "vorbis":
         raise ValueError("expected one Vorbis audio stream in the OGG file")
-    if not isinstance(stream.get("duration_ts"), str) or not isinstance(
+    # ffprobe writes duration_ts as a JSON number; bool is excluded by type().
+    if type(stream.get("duration_ts")) not in (int, str) or not isinstance(
         stream.get("time_base"), str
     ):
         raise ValueError("could not determine the OGG duration")

@@ -73,6 +73,17 @@ class AudioMetadataTests(unittest.TestCase):
                 1000,
             )
 
+    def test_integer_duration_from_real_ffprobe_is_accepted(self):
+        with patch.object(
+            build_sound_pack,
+            "run_check",
+            return_value='{"streams":[{"codec_name":"vorbis","duration_ts":500,"time_base":"1/1000"}]}',
+        ):
+            self.assertEqual(
+                build_sound_pack.audio_length_ms(Path("audio.ogg"), "ffprobe"),
+                500,
+            )
+
     def test_malformed_metadata_is_rejected(self):
         invalid_metadata = (
             "not json",
